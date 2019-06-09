@@ -60,13 +60,16 @@ public class Config {
 
 ### `javaparser` 包的下载
 
-详见[javaparser](./JavaParser)
+详见
+[javaparser](https://github.com/hsjfans/api-doc/wiki/JavaParser)
 
 ### `jar` 包问题
 由于目前还未支持对 `jar`包内文件的读入，所以类加载时，可能会报`ClassNotFoundException`,这个预计下个迭代后处理掉。
 
 ### `javaDocTag` 问题
-自定义的 `javaDocTag`，详见[JavaDocTag](./JavaDocTag)
+自定义的 `javaDocTag`，详见 
+
+[JavaDocTag](https://github.com/hsjfans/api-doc/wiki/JavaDocTag)
 
 
 
